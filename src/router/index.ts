@@ -28,6 +28,8 @@ const router = createRouter({
         { path: '/daftar', component: () => import('@/views/auth/RegisterView.vue'), meta: { guest: true, title: 'Daftar' } },
         { path: '/lupa-kata-sandi', component: () => import('@/views/auth/ForgotPasswordView.vue'), meta: { guest: true, title: 'Lupa Kata Sandi' } },
         { path: '/verifikasi-otp', component: () => import('@/views/auth/OtpView.vue'), meta: { step: 'otp', title: 'Verifikasi Nomor' } },
+        { path: '/verifikasi-identitas', component: () => import('@/views/onboarding/IdentityView.vue'), meta: { step: 'identity', title: 'Verifikasi Identitas' } },
+        { path: '/buat-pin', component: () => import('@/views/onboarding/PinSetupView.vue'), meta: { step: 'pin', title: 'Buat PIN' } },
       ],
     },
     {
