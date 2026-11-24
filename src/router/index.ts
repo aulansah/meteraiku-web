@@ -41,6 +41,7 @@ const router = createRouter({
         { path: 'pembayaran/:id', component: () => import('@/views/user/PaymentView.vue'), meta: { title: 'Pembayaran' } },
         { path: 'dokumen', component: () => import('@/views/user/DocumentsView.vue'), meta: { title: 'Dokumen' } },
         { path: 'dokumen/:id', component: () => import('@/views/user/DocumentDetailView.vue'), meta: { title: 'Detail Dokumen' } },
+        { path: 'dokumen/:id/bubuhkan', component: () => import('@/views/user/StampView.vue'), meta: { title: 'Bubuhkan Stempel' } },
         { path: 'riwayat', component: () => import('@/views/user/HistoryView.vue'), meta: { title: 'Riwayat Saldo' } },
         { path: 'notifikasi', component: () => import('@/views/user/NotificationsView.vue'), meta: { title: 'Notifikasi' } },
         { path: 'akun', component: () => import('@/views/user/ProfileView.vue'), meta: { title: 'Akun' } },
