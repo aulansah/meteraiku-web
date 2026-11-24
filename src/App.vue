@@ -1,3 +1,3 @@
 <template>
-  <main class="center"><h1>MeteraiKu</h1></main>
+  <RouterView />
 </template>
