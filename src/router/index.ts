@@ -39,6 +39,7 @@ const router = createRouter({
         { path: '', component: () => import('@/views/user/HomeView.vue'), meta: { title: 'Beranda' } },
         { path: 'beli', component: () => import('@/views/user/PurchaseView.vue'), meta: { title: 'Beli e-Meterai' } },
         { path: 'pembayaran/:id', component: () => import('@/views/user/PaymentView.vue'), meta: { title: 'Pembayaran' } },
+        { path: 'dokumen', component: () => import('@/views/user/DocumentsView.vue'), meta: { title: 'Dokumen' } },
         { path: 'riwayat', component: () => import('@/views/user/HistoryView.vue'), meta: { title: 'Riwayat Saldo' } },
         { path: 'notifikasi', component: () => import('@/views/user/NotificationsView.vue'), meta: { title: 'Notifikasi' } },
         { path: 'akun', component: () => import('@/views/user/ProfileView.vue'), meta: { title: 'Akun' } },
