@@ -53,6 +53,7 @@ const router = createRouter({
       meta: { admin: true },
       children: [
         { path: '', component: () => import('@/views/admin/AdminDashboardView.vue'), meta: { admin: true, title: 'Dasbor Admin' } },
+        { path: 'verifikasi', component: () => import('@/views/admin/AdminVerificationsView.vue'), meta: { admin: true, title: 'Verifikasi Identitas' } },
       ],
     },
     { path: '/:pathMatch(.*)*', component: () => import('@/views/NotFoundView.vue'), meta: { title: 'Halaman Tidak Ditemukan' } },
