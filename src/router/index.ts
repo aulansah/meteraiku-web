@@ -24,6 +24,8 @@ const router = createRouter({
       redirect: '/masuk',
       component: () => import('@/layouts/AuthLayout.vue'),
       children: [
+        { path: '/masuk', component: () => import('@/views/auth/LoginView.vue'), meta: { guest: true, title: 'Masuk' } },
+        { path: '/daftar', component: () => import('@/views/auth/RegisterView.vue'), meta: { guest: true, title: 'Daftar' } },
       ],
     },
     {
