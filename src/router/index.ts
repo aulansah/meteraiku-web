@@ -55,6 +55,8 @@ const router = createRouter({
         { path: '', component: () => import('@/views/admin/AdminDashboardView.vue'), meta: { admin: true, title: 'Dasbor Admin' } },
         { path: 'verifikasi', component: () => import('@/views/admin/AdminVerificationsView.vue'), meta: { admin: true, title: 'Verifikasi Identitas' } },
         { path: 'pengguna', component: () => import('@/views/admin/AdminUsersView.vue'), meta: { admin: true, title: 'Pengguna' } },
+        { path: 'pesanan', component: () => import('@/views/admin/AdminOrdersView.vue'), meta: { admin: true, title: 'Pesanan' } },
+        { path: 'pembubuhan', component: () => import('@/views/admin/AdminStampsView.vue'), meta: { admin: true, title: 'Pembubuhan' } },
       ],
     },
     { path: '/:pathMatch(.*)*', component: () => import('@/views/NotFoundView.vue'), meta: { title: 'Halaman Tidak Ditemukan' } },
