@@ -26,6 +26,8 @@ const router = createRouter({
       children: [
         { path: '/masuk', component: () => import('@/views/auth/LoginView.vue'), meta: { guest: true, title: 'Masuk' } },
         { path: '/daftar', component: () => import('@/views/auth/RegisterView.vue'), meta: { guest: true, title: 'Daftar' } },
+        { path: '/lupa-kata-sandi', component: () => import('@/views/auth/ForgotPasswordView.vue'), meta: { guest: true, title: 'Lupa Kata Sandi' } },
+        { path: '/verifikasi-otp', component: () => import('@/views/auth/OtpView.vue'), meta: { step: 'otp', title: 'Verifikasi Nomor' } },
       ],
     },
     {
