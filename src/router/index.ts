@@ -36,6 +36,7 @@ const router = createRouter({
       path: '/',
       component: () => import('@/layouts/UserLayout.vue'),
       children: [
+        { path: '', component: () => import('@/views/user/HomeView.vue'), meta: { title: 'Beranda' } },
       ],
     },
     {
