@@ -1,0 +1,146 @@
+/* Token desain MeteraiKu (sama dengan design system Figma & aplikasi Flutter). */
+:root {
+  --green-900: #123529;
+  --green-800: #1b4d3e;
+  --green-50: #e7eeec;
+  --gold-500: #c9a24b;
+  --gold-50: #fbf4e4;
+  --bg: #f7f8f7;
+  --surface: #ffffff;
+  --text: #1a1d1b;
+  --text-2: #5c635f;
+  --border: #e1e4e1;
+  --disabled: #b3b8b4;
+  --success: #2e7d4f;
+  --success-bg: #e7f3ec;
+  --warning: #8a6508;
+  --warning-bg: #fbf4e1;
+  --error: #c1403d;
+  --error-bg: #fbeaea;
+  --info: #2b6cb0;
+  --info-bg: #e9f1fa;
+  --radius-sm: 6px;
+  --radius-md: 10px;
+  --radius-lg: 16px;
+  --shadow-1: 0 1px 3px rgba(18, 53, 41, 0.08);
+  --shadow-2: 0 6px 18px rgba(18, 53, 41, 0.12);
+  --font: 'Inter', system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif;
+  color-scheme: light;
+}
+
+* { box-sizing: border-box; }
+html, body { margin: 0; padding: 0; }
+body {
+  font-family: var(--font);
+  font-size: 15px;
+  line-height: 1.5;
+  color: var(--text);
+  background: var(--bg);
+  -webkit-font-smoothing: antialiased;
+}
+a { color: var(--green-800); }
+h1, h2, h3 { margin: 0; line-height: 1.25; }
+h1 { font-size: 24px; font-weight: 700; }
+h2 { font-size: 18px; font-weight: 650; }
+h3 { font-size: 15px; font-weight: 650; }
+p { margin: 0; }
+img { max-width: 100%; }
+:focus-visible { outline: 2px solid var(--gold-500); outline-offset: 2px; }
+
+.muted { color: var(--text-2); }
+.small { font-size: 13px; }
+.mono { font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; }
+.stack { display: flex; flex-direction: column; gap: 16px; }
+.stack-sm { display: flex; flex-direction: column; gap: 8px; }
+.row { display: flex; align-items: center; gap: 12px; flex-wrap: wrap; }
+.row-between { display: flex; align-items: center; justify-content: space-between; gap: 12px; flex-wrap: wrap; }
+.grid-2 { display: grid; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); gap: 16px; }
+.grid-stats { display: grid; grid-template-columns: repeat(auto-fill, minmax(190px, 1fr)); gap: 14px; }
+
+.card {
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: var(--radius-lg);
+  box-shadow: var(--shadow-1);
+  padding: 20px;
+}
+.card-flat { background: var(--surface); border: 1px solid var(--border); border-radius: var(--radius-lg); }
+
+/* Tombol */
+.btn {
+  display: inline-flex; align-items: center; justify-content: center; gap: 8px;
+  height: 44px; padding: 0 20px; border-radius: var(--radius-md);
+  font: 600 14.5px var(--font); cursor: pointer; text-decoration: none;
+  border: 1.5px solid transparent; transition: background .15s, border-color .15s;
+  white-space: nowrap;
+}
+.btn:disabled { cursor: not-allowed; background: #e1e4e1 !important; color: var(--disabled) !important; border-color: transparent !important; }
+.btn-primary { background: var(--green-800); color: #fff; }
+.btn-primary:hover:not(:disabled) { background: var(--green-900); }
+.btn-secondary { background: transparent; color: var(--green-800); border-color: var(--green-800); }
+.btn-secondary:hover:not(:disabled) { background: var(--green-50); }
+.btn-danger { background: transparent; color: var(--error); border-color: var(--error); }
+.btn-danger:hover:not(:disabled) { background: var(--error-bg); }
+.btn-ghost { background: transparent; color: var(--green-800); }
+.btn-ghost:hover:not(:disabled) { background: var(--green-50); }
+.btn-sm { height: 34px; padding: 0 12px; font-size: 13px; }
+.btn-block { width: 100%; }
+
+/* Formulir */
+.field { display: flex; flex-direction: column; gap: 6px; }
+.field label { font-size: 13.5px; font-weight: 600; }
+.input, select.input, textarea.input {
+  height: 46px; padding: 0 14px; border: 1px solid var(--border); border-radius: var(--radius-md);
+  font: 400 15px var(--font); color: var(--text); background: #fff; width: 100%;
+}
+textarea.input { height: auto; min-height: 96px; padding: 12px 14px; resize: vertical; }
+.input:focus { outline: none; border: 2px solid var(--green-800); padding: 0 13px; }
+textarea.input:focus { padding: 11px 13px; }
+.input[aria-invalid='true'] { border: 2px solid var(--error); }
+.hint { font-size: 12.5px; color: var(--text-2); }
+
+/* Pesan */
+.alert { padding: 12px 14px; border-radius: var(--radius-md); font-size: 13.5px; }
+.alert-error { background: var(--error-bg); color: var(--error); }
+.alert-success { background: var(--success-bg); color: var(--success); }
+.alert-warning { background: var(--warning-bg); color: var(--warning); }
+.alert-info { background: var(--info-bg); color: var(--info); }
+
+/* Lencana */
+.badge { display: inline-flex; align-items: center; gap: 6px; padding: 3px 10px; border-radius: 999px; font-size: 12px; font-weight: 600; white-space: nowrap; }
+.badge::before { content: ''; width: 6px; height: 6px; border-radius: 50%; background: currentColor; }
+.badge-success { background: var(--success-bg); color: var(--success); }
+.badge-warning { background: var(--warning-bg); color: var(--warning); }
+.badge-error { background: var(--error-bg); color: var(--error); }
+.badge-info { background: var(--info-bg); color: var(--info); }
+.badge-neutral { background: #eef0ee; color: var(--text-2); }
+
+/* Tab / filter */
+.tabs { display: flex; gap: 8px; flex-wrap: wrap; }
+.tab {
+  height: 34px; padding: 0 14px; border-radius: 999px; border: 1px solid var(--border);
+  background: #fff; color: var(--text-2); font: 600 13px var(--font); cursor: pointer;
+}
+.tab[aria-pressed='true'] { background: var(--green-800); border-color: var(--green-800); color: #fff; }
+
+/* Tabel */
+.table-wrap { overflow-x: auto; }
+table.table { width: 100%; border-collapse: collapse; font-size: 13.5px; }
+.table th { text-align: left; font-weight: 600; color: var(--text-2); padding: 10px 14px; border-bottom: 1px solid var(--border); white-space: nowrap; font-size: 12.5px; text-transform: uppercase; letter-spacing: .03em; }
+.table td { padding: 12px 14px; border-bottom: 1px solid var(--border); vertical-align: middle; }
+.table tr:last-child td { border-bottom: 0; }
+.table tr.clickable { cursor: pointer; }
+.table tr.clickable:hover td, .table tr.selected td { background: var(--green-50); }
+
+.spinner {
+  width: 22px; height: 22px; border-radius: 50%;
+  border: 3px solid var(--green-50); border-top-color: var(--green-800);
+  animation: spin .8s linear infinite;
+}
+@keyframes spin { to { transform: rotate(360deg); } }
+.center { display: flex; align-items: center; justify-content: center; padding: 48px 16px; }
+.sr-only { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; }
+
+@media (prefers-reduced-motion: reduce) {
+  * { animation: none !important; transition: none !important; }
+}
