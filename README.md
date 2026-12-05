@@ -111,5 +111,9 @@ npm run test:e2e
 ## CI
 
 GitHub Actions runs `npm ci`, `npm run type-check` and `npm run build` on every push and pull request
-to `main` and `develop`.
+to `master`, `qa` and `dev`.
 
+## Git workflow
+
+`master` (releases, tagged) · `qa` (testing) · `dev` (integration) · one `feature/<name>` branch per feature from `dev`,
+merged back with `--no-ff` · [Conventional Commits](https://www.conventionalcommits.org/).
